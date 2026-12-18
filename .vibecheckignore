@@ -1,0 +1,3 @@
+# Vibe Check scanning its own repo: the sample apps and tests contain fake keys on purpose.
+examples/
+tests/

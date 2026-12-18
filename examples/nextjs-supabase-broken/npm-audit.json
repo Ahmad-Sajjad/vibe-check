@@ -1,0 +1,42 @@
+{
+  "auditReportVersion": 2,
+  "vulnerabilities": {
+    "next": {
+      "name": "next",
+      "severity": "critical",
+      "isDirect": true,
+      "via": [
+        {
+          "source": 1101446,
+          "name": "next",
+          "title": "Authorization Bypass in Next.js Middleware",
+          "url": "https://github.com/advisories/GHSA-f82v-jwr5-mffw",
+          "severity": "critical",
+          "range": ">= 13.0.0 < 13.5.9 || >= 14.0.0 < 14.2.25"
+        }
+      ],
+      "range": ">= 13.0.0 < 14.2.25",
+      "fixAvailable": { "name": "next", "version": "14.2.25", "isSemVerMajor": false }
+    },
+    "jsonwebtoken": {
+      "name": "jsonwebtoken",
+      "severity": "high",
+      "isDirect": true,
+      "via": [
+        {
+          "source": 1097690,
+          "name": "jsonwebtoken",
+          "title": "jsonwebtoken unrestricted key type could lead to legacy keys usage",
+          "url": "https://github.com/advisories/GHSA-8cf7-32gw-wr33",
+          "severity": "high",
+          "range": "<=8.5.1"
+        }
+      ],
+      "range": "<=8.5.1",
+      "fixAvailable": { "name": "jsonwebtoken", "version": "9.0.2", "isSemVerMajor": true }
+    }
+  },
+  "metadata": {
+    "vulnerabilities": { "info": 0, "low": 0, "moderate": 0, "high": 1, "critical": 1, "total": 2 }
+  }
+}

@@ -1,0 +1,24 @@
+.env
+.env.*
+!.env.example
+node_modules/
+config/private/
+dist/
+build/
+.cache/
+__pycache__/
+.venv/
+*.log
+.DS_Store
+Thumbs.db
+
+# Sample apps keep their fake .env files on purpose
+!examples/**/.env
+tests/.work/
+
+# Demo output
+/report.html
+/report.md
+/report.json
+/before.json
+/after.json

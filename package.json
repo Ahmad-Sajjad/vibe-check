@@ -1,0 +1,36 @@
+{
+  "name": "vibe-check",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Scan AI-built apps (Next.js, React, Supabase, Lovable, Bolt) for security problems and launch readiness.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "vibe-check": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "scan": "node dist/cli.js scan",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "security",
+    "scanner",
+    "supabase",
+    "nextjs",
+    "vibe-coding",
+    "cli"
+  ],
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
